@@ -19,10 +19,6 @@ Submission deadline: 08 October, 2021
 
 ***
 
-### Assignment Git Repository : https://github.com/aryaniiit002/Virtual-Form-Builder
-
-***
-
 ### Few more features of architecture challenges we could solve in the form builder -
 
 - Login/Register - (Authentication).
